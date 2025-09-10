@@ -1,0 +1,33 @@
+src
+|-- main
+|   |-- java
+|   |   `-- com
+|   |       `-- example
+|   |           `-- demo
+|   |                |-- BlogApplication.java
+|   |                |-- controller
+|   |                |    `-- BlogController.java
+|   |                |-- service
+|   |                |    `-- BlogService.java
+|   |                |-- repository
+|   |                |    `-- BlogRepository.java
+|   |                |-- model
+|   |                |    `-- BlogPost.java
+|   |                |-- dto
+|   |                |    `-- BlogPostDto.java
+|   |                |-- exception
+|   |                |    `-- BlogException.java
+|   |                |-- config
+|   |                |    `-- BlogConfig.java
+|   |-- resources
+|   |    |-- application.properties
+|   |    |-- static
+|   |    |-- templates
+|-- test
+|   |-- java
+|   |    `-- com
+|   |        `-- example
+|   |            `-- blog
+|   |                `-- BlogControllerTest.java
+|   |-- resources
+
